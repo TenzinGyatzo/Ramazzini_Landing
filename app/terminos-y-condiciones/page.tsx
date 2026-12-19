@@ -92,7 +92,7 @@ const termsHtml = `
 <section class="terms-section">
 <h5 id="capitulo-vi-suspension-o-cancelacion-de-la-cuenta">CAPÍTULO VI. SUSPENSIÓN O CANCELACIÓN DE LA CUENTA</h5>
 <p>Si RAMAZZINI determina que el USUARIO incumplió los TÉRMINOS Y CONDICIONES de una manera notoria o grave, se le hará llegar un comunicado mediante correo electrónico en donde se explicará el motivo de la suspensión y el terminado de esta. O en su caso la inhabilitación definitiva a el acceso de su cuenta. Asimismo, al momento de infringir reiteradamente los derechos de propiedad intelectual de otras personas o del SITIO WEB, también es causal de suspensión o cancelación de la cuenta.</p>
-<p>El USUARIO puede obtener más información sobre lo que puede hacer si se inhabilito su cuenta y si considera que la inhabilitación de su cuenta fue injustificada, comunicándose directamente en el domicilio, teléfono y/o correo electrónico de la oficina de privacidad mencionado en el capítulo IX de esta política de TÉRMINOS Y CONDICIONES.</p>
+<p>El USUARIO puede obtener más información sobre lo que puede hacer si se inhabilito su cuenta y si considera que la inhabilitación de su cuenta fue injustificada, comunicándose directamente en el domicilio, teléfono y/o correo electrónico de la oficina de privacidad mencionado en el capítulo XIV de esta política de TÉRMINOS Y CONDICIONES.</p>
 <p>RAMAZZINI, se reserva el derecho a denegar, a su entera discreción, el acceso de un USUARIO a este SITIO WEB, sin previo aviso.</p>
 </section>
 <section class="terms-section">
@@ -149,7 +149,7 @@ const termsHtml = `
 </section>
 <section class="terms-section">
 <h5 id="capitulo-xiii-confidencialidad">CAPÍTULO XIII. CONFIDENCIALIDAD</h5>
-<p>RAMAZZINI, se obliga a mantener confidencial la información que reciba del USUARIO que tenga dicho carácter conforme a las disposiciones legales aplicables, en la República Mexicana. RAMAZZINI no asume ninguna obligación de mantener confidencial cualquier otra información que el USUARIO le proporcione directa o indirectamente de su persona propia o de un tercero, ya sea al inscribirse al SITIO WEB o en cualquier otro momento posterior, incluyendo aquella información que el USUARIO proporcione a través de boletines, pizarras o platica en línea (chats); así como, la información que obtenga RAMAZZINI a través de las cookies que se describen en el capítulo VII.</p>
+<p>RAMAZZINI, se obliga a mantener confidencial la información que reciba del USUARIO que tenga dicho carácter conforme a las disposiciones legales aplicables, en la República Mexicana. RAMAZZINI no asume ninguna obligación de mantener confidencial cualquier otra información que el USUARIO le proporcione directa o indirectamente de su persona propia o de un tercero, ya sea al inscribirse al SITIO WEB o en cualquier otro momento posterior, incluyendo aquella información que el USUARIO proporcione a través de boletines, pizarras o platica en línea (chats); así como, la información que obtenga RAMAZZINI a través de las cookies que se describen en el capítulo XII.</p>
 <p>Mediante el uso del SITIO WEB, el USUARIO autoriza a RAMAZZINI, a sus filiales, socios comerciales y demás personas interesadas a utilizar, publicar, reproducir, comunicar y transmitir la información no confidencial o no individual, en términos de lo establecido en el artículo 109 de la Ley Federal de los Derechos de Autor y de la fracción I del artículo 76 bis de la Ley Federal de Protección al Consumidor.</p>
 </section>
 <section class="terms-section">
@@ -200,6 +200,8 @@ const termsHtml = `
 </ul>
 <p>Para verificar que se encuentra en un entorno protegido el USUARIO debe de asegurarse que aparezca una S en la barra de navegación.</p>
 <p>Sin embarco y a pesar de contar con herramientas seguras para la protección de los datos enviados a través de internet, no se puede garantizar al 100%.</p>
+<p>DATOS DE ACTIVIDAD DE LOS USUARIOS DE LA PLATAFORMA. Para la seguridad de la información, la plataforma registra la actividad relevante de cada USUARIO (inicios de sesión, creación, modificación, finalización, eliminación y exportación de información), así como la fecha, la hora, la dirección IP y el navegador desde los que inicia sesión. Estos registros se revisan de forma periódica y automatizada para detectar usos indebidos, accesos no autorizados y fallas, y se usan para atender incidentes de seguridad. Se conservan mientras la cuenta del proveedor de salud esté activa y durante el tiempo que exija la normatividad aplicable.</p>
+<p>Estos registros no se usan con fines comerciales. Solo tienen acceso a ellos RAMAZZINI, el proveedor de salud al que pertenece el USUARIO respecto de su propia organización, y los proveedores de infraestructura y correo electrónico que prestan servicio a RAMAZZINI, en la medida necesaria para operarlo; o una autoridad competente que los requiera.</p>
 <p>ACEPTACIÓN Y CONSENTIMIENTO. Como USUARIO del SITIO WEB, declara haber sido informado de las condiciones sobre protección de datos de carácter personal, acepta y consiente el tratamiento de los mismos por parte de RAMAZZINI en la forma y para las finalidades indicadas en esta política de TÉRMINOS Y CONDICIONES.</p>
 </section>
 <section class="terms-section">
@@ -207,7 +209,7 @@ const termsHtml = `
 <p>El USUARIO tiene derecho de acceder a sus DATOS PERSONALES que RAMAZZINI posee y a los detalles del tratamiento de los mismos, así como a rectificarlos en caso de ser inexactos o incompletos; cancelarlos cuando considere que no se requieren para alguna de las finalidades señaladas en el presente TÉRMINOS Y CONDICIONES, estén siendo utilizados para finalidades no consentidas o haya finalizado la relación contractual o de servicio, o bien oponerse al tratamiento de los mismos para fines específicos.</p>
 <p>PROCEDIMIENTO. Los mecanismos que se han implementados para el ejercicio de dichos derechos, los cuales se conocen como DERECHOS ARCO que se refieren a la rectificación, cancelación, y oposición del titular respecto al tratamiento de sus DATOS PERSONALES.</p>
 <ol class="terms-list-numbers">
-<li>Presentación de la solicitud respectiva a los DERECHOS ARCO, en el domicilio de la oficina de privacidad, mismo que fue debidamente señalado en el capítulo X del presente.</li>
+<li>Presentación de la solicitud respectiva a los DERECHOS ARCO, en el domicilio de la oficina de privacidad, mismo que fue debidamente señalado en el capítulo XIV del presente.</li>
 <li>La solicitud debe de contener la siguiente información:
             <ol class="terms-list-roman">
 <li>Nombre del titular de los datos personales</li>
@@ -218,7 +220,7 @@ const termsHtml = `
 </li>
 <li>El plazo para atender su solicitud es de: 30 días.</li>
 </ol>
-<p>Si el USUARIO considera que su derecho de protección de DATOS PERSONALES ha sido lesionado por alguna conducta, actuación o respuesta por parte de RAMAZZINI, presume que en el tratamiento de sus DATOS PERSONALES existe alguna violación a las disposiciones previstas en la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, podrá interponer la queja o denuncia correspondiente ante el INAI.</p>
+<p>Si el USUARIO considera que su derecho de protección de DATOS PERSONALES ha sido lesionado por alguna conducta, actuación o respuesta por parte de RAMAZZINI, presume que en el tratamiento de sus DATOS PERSONALES existe alguna violación a las disposiciones previstas en la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, podrá interponer la queja o denuncia correspondiente ante la autoridad competente en materia de protección de datos personales.</p>
 </section>
 <section class="terms-section">
 <h5 id="capitulo-xvi-modificaciones-a-los-terminos-y-condiciones">CAPÍTULO XVI. MODIFICACIONES A LOS TÉRMINOS Y CONDICIONES</h5>
@@ -297,6 +299,7 @@ export default function TermsPage() {
           servicios, tratamiento de información y políticas relacionadas con la
           plataforma.
         </p>
+        <p>Última actualización: 19 de diciembre de 2026.</p>
       </section>
 
       <section
